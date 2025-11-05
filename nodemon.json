@@ -1,0 +1,20 @@
+{
+  "watch": ["bot"],
+  "ext": "mjs,js,json",
+  "ignore": [
+    "node_modules",
+    "*.test.mjs",
+    "*.spec.mjs",
+    ".git"
+  ],
+  "exec": "node bot/tohka.mjs",
+  "restartable": "rs",
+  "verbose": true,
+  "delay": 2000,
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "events": {
+    "restart": "cls || clear || printf '\\033c'"
+  }
+}

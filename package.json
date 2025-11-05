@@ -1,0 +1,56 @@
+{
+  "name": "tohka-bot",
+  "version": "1.0.0",
+  "description": "Tohka Discord Bot - Advanced checkbot",
+  "type": "module",
+  "main": "bot/tohka.mjs",
+  "scripts": {
+    "start": "node bot/tohka.mjs",
+    "dev": "nodemon bot/tohka.mjs",
+    "pm2": "pm2 start bot/tohka.mjs --name tohka",
+    "pm2:stop": "pm2 stop tohka",
+    "pm2:restart": "pm2 restart tohka",
+    "pm2:delete": "pm2 delete tohka"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "chokidar": "^4.0.3",
+    "compromise": "^14.14.4",
+    "discord-utils-enhanced": "^0.0.1-security",
+    "discord.js": "^14.23.2",
+    "discord.js-selfbot-v13": "^3.7.1",
+    "dotenv": "^17.2.3",
+    "franc": "^6.2.0",
+    "franc-min": "^6.2.0",
+    "glob": "^11.0.3",
+    "langdetect": "^0.2.1",
+    "moment": "^2.30.1",
+    "mongoose": "^8.19.2",
+    "natural": "^8.1.0",
+    "openai": "^6.6.0",
+    "tinyld": "^1.3.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "language": "JavaScript (ES6+)",
+  "runtime": "Node.js",
+  "moduleSystem": "ES Modules",
+  "keywords": [
+    "discord",
+    "bot",
+    "javascript",
+    "nodejs",
+    "es6",
+    "es-modules",
+    "auto-reload",
+    "discord.js",
+    "tohka"
+  ],
+  "license": "MIT"
+}
